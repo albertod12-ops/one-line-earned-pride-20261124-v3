@@ -7,6 +7,8 @@ exact bytes in place, with mode 0644, every run the same.
 
 from pathlib import Path
 
+# The line is the whole entry: one quiet moment, no setup, no moral.
+
 LINE = "He tied his daughter's shoes with one hand for the first time since the accident, and she didn't even notice — she just ran."
 
 OUT = Path("/output/entry.txt")
